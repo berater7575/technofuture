@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akıllı Şehirler | TechnoFuture</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;background:#020712;color:white;}
+.navbar{height:75px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#020712;border-bottom:1px solid rgba(255,255,255,0.08);}
+.logo,.navbar a{color:white;text-decoration:none;font-weight:bold;}
+.logo{font-size:22px;}
+.navbar a{margin-left:25px;}
+.page-hero{min-height:620px;display:flex;align-items:center;padding:80px 6%;background:linear-gradient(90deg,#020712 0%,rgba(2,7,18,0.88) 45%,rgba(2,7,18,0.25) 100%),url("akillisehirler.png");background-size:cover;background-position:center;}
+.hero-text{max-width:650px;}
+.ust{color:#0ea5e9;font-weight:bold;margin-bottom:20px;}
+.hero-text h1{font-size:64px;line-height:1.1;margin-bottom:25px;}
+.hero-text h1 span{color:#0b8cff;}
+.hero-text p{color:#cbd5e1;line-height:1.8;font-size:18px;margin-bottom:30px;}
+.btn{display:inline-block;background:linear-gradient(135deg,#0ea5e9,#3f37cf);padding:15px 28px;color:white;text-decoration:none;border-radius:10px;font-weight:bold;}
+.content{padding:70px 8%;}
+.content h2{color:#0ea5e9;font-size:32px;margin-bottom:15px;margin-top:35px;}
+.content p{color:#cbd5e1;line-height:1.8;font-size:17px;margin-bottom:30px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:30px 0;}
+.card{background:#071122;padding:25px;border-radius:15px;border:1px solid rgba(14,165,233,0.25);}
+.card h3{margin-bottom:10px;color:white;}
+@media(max-width:900px){.page-hero{text-align:center;}.hero-text h1{font-size:42px;}.cards{grid-template-columns:1fr;}}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">◎ TECHNOFUTURE</a>
+    <div>
+        <a href="index.html">Anasayfa</a>
+        <a href="index.html#kategoriler">Kategoriler</a>
+    </div>
+</nav>
+
+<section class="page-hero">
+    <div class="hero-text">
+        <p class="ust">Geleceğin Teknolojileri</p>
+        <h1>Akıllı <br><span>Şehirler</span></h1>
+        <p>
+            Akıllı şehirler, teknoloji ve veri kullanımını şehir yaşamına entegre ederek
+            ulaşım, enerji, güvenlik ve çevre yönetimini daha verimli hale getirir.
+        </p>
+        <a href="#detay" class="btn">Detayları Gör →</a>
+    </div>
+</section>
+
+<section id="detay" class="content">
+
+    <h2>Akıllı Şehirler Nedir?</h2>
+    <p>
+        Akıllı şehirler, bilgi teknolojileri, sensörler, internet bağlantılı cihazlar ve
+        veri analiz sistemleri kullanılarak şehir hizmetlerinin daha verimli yönetildiği
+        modern şehir modelleridir. Bu sistemlerde trafik yoğunluğu, enerji tüketimi,
+        hava kalitesi, güvenlik ve kamu hizmetleri sürekli olarak izlenebilir ve elde edilen
+        verilerle daha doğru kararlar alınabilir.
+    </p>
+
+    <h2>Kullanım Alanları</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Akıllı Ulaşım</h3>
+            <p>
+                Trafik ışıkları, toplu taşıma sistemleri ve yol yoğunluğu verileri analiz edilerek
+                ulaşım daha hızlı ve düzenli hale getirilebilir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Enerji Yönetimi</h3>
+            <p>
+                Akıllı elektrik şebekeleri sayesinde enerji tüketimi takip edilir ve kaynaklar
+                daha verimli kullanılabilir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Güvenlik ve Çevre</h3>
+            <p>
+                Kameralar, sensörler ve çevre izleme sistemleri sayesinde şehir güvenliği
+                ve hava kalitesi daha etkili şekilde kontrol edilebilir.
+            </p>
+        </div>
+    </div>
+
+    <h2>Gelecekte Akıllı Şehirler</h2>
+    <p>
+        Gelecekte şehir nüfusunun artmasıyla birlikte kaynakların daha planlı kullanılması
+        büyük önem kazanacaktır. Akıllı şehir teknolojileri, trafik sorunlarını azaltmak,
+        çevre kirliliğini önlemek, enerji tasarrufu sağlamak ve vatandaşlara daha kaliteli
+        hizmet sunmak için önemli bir rol oynayacaktır.
+    </p>
+
+    <a href="index.html#kategoriler" class="btn">← Kategorilere Geri Dön</a>
+
+</section>
+
+</body>
+</html>

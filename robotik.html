@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robotik | TechnoFuture</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#020712;
+    color:white;
+}
+
+.navbar{
+    height:75px;
+    padding:0 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#020712;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+}
+
+.page-hero{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+    padding:80px 6%;
+    background:
+    linear-gradient(90deg,#020712 0%,rgba(2,7,18,0.88) 45%,rgba(2,7,18,0.25) 100%),
+    url("https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-text{
+    max-width:650px;
+}
+
+.ust{
+    color:#0ea5e9;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero-text h1{
+    font-size:64px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-text h1 span{
+    color:#0b8cff;
+}
+
+.hero-text p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(135deg,#0ea5e9,#4f46e5);
+    padding:15px 28px;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.content{
+    padding:70px 8%;
+}
+
+.content h2{
+    color:#0ea5e9;
+    font-size:32px;
+    margin-bottom:15px;
+    margin-top:35px;
+}
+
+.content p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin:30px 0;
+}
+
+.card{
+    background:#071122;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(14,165,233,0.25);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:white;
+}
+
+@media(max-width:900px){
+    .page-hero{text-align:center;}
+    .hero-text h1{font-size:42px;}
+    .cards{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">◎ TECHNOFUTURE</a>
+    <div>
+        <a href="index.html">Anasayfa</a>
+        <a href="index.html#kategoriler">Kategoriler</a>
+    </div>
+</nav>
+
+<section class="page-hero">
+    <div class="hero-text">
+        <p class="ust">Geleceğin Teknolojileri</p>
+        <h1>Robotik <br><span>Sistemler</span></h1>
+        <p>
+            Robotik teknolojiler, insanların yaptığı birçok işi daha hızlı,
+            güvenli ve verimli şekilde yapabilen akıllı makinelerin geliştirilmesini sağlar.
+        </p>
+        <a href="#detay" class="btn">Detayları Gör →</a>
+    </div>
+</section>
+
+<section id="detay" class="content">
+
+  <h2>Robotik Nedir?</h2>
+
+<p>
+Robotik, makinelerin tasarlanması, üretilmesi, programlanması ve kontrol edilmesiyle ilgilenen disiplinler arası bir teknoloji alanıdır. Bu alan; mühendislik, bilgisayar bilimi, elektronik ve yapay zekâ gibi farklı bilim dallarını bir araya getirerek akıllı sistemlerin geliştirilmesini sağlar. Robotlar yalnızca fabrikalarda kullanılan sabit makinelerden ibaret değildir; günümüzde sağlık, eğitim, savunma, tarım, uzay araştırmaları ve günlük yaşam gibi birçok farklı alanda aktif olarak kullanılmaktadır. Bu da robotik teknolojisinin ne kadar geniş bir etki alanına sahip olduğunu göstermektedir.
+</p>
+
+<p>
+Robotik sistemler, sensörler sayesinde çevrelerini algılayabilir, yazılımlar sayesinde bu verileri işleyerek karar verebilir ve motorlar yardımıyla hareket ederek belirli görevleri yerine getirebilir. Örneğin bir robot, kameralar ve sensörler aracılığıyla bulunduğu ortamı analiz edebilir, engelleri algılayarak yönünü değiştirebilir veya verilen bir görevi en verimli şekilde tamamlamak için kendi hareketlerini optimize edebilir. Bu özellikler, robotları yalnızca komut alan makineler olmaktan çıkarıp daha akıllı ve otonom sistemler haline getirmektedir.
+</p>
+
+<p>
+Günümüzde robotik teknolojisi, özellikle endüstri 4.0 ile birlikte daha da önem kazanmıştır. Üretim hatlarında kullanılan robotlar, insan gücünü destekleyerek daha hızlı, hatasız ve verimli üretim yapılmasını sağlar. Sağlık alanında cerrahi robotlar hassas operasyonların gerçekleştirilmesine yardımcı olurken, eğitimde kullanılan robotlar öğrencilerin teknolojiyle etkileşimini artırmaktadır. Tarımda ise robotlar, ürünlerin ekiminden hasadına kadar birçok süreci otomatikleştirerek verimliliği artırmaktadır.
+</p>
+
+<p>
+Gelecekte robotik alanının daha da gelişmesiyle birlikte, insanlarla daha uyumlu çalışabilen, öğrenebilen ve kendi kararlarını daha etkin şekilde verebilen robotların hayatımıza daha fazla entegre olması beklenmektedir. Yapay zekâ ile birleşen robotik sistemler sayesinde hem iş dünyasında hem de günlük yaşamda büyük kolaylıklar sağlanacak, birçok alanda köklü değişimler yaşanacaktır. Bu nedenle robotik, geleceğin en önemli ve hızlı gelişen teknoloji alanlarından biri olarak kabul edilmektedir.
+</p>
+  <h2 class="section-title">Kullanım Alanları</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <h3>🏭 Sanayi</h3>
+    <p>
+    Fabrikalarda üretim, montaj, paketleme ve kalite kontrol gibi işlemlerde robotlar yoğun şekilde kullanılır. Bu sayede üretim süreçleri hem daha hızlı hem de daha hatasız hale gelir. Robotlar, tekrarlayan ve zor görevleri yüksek hassasiyetle yerine getirerek verimliliği artırır.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🏥 Sağlık</h3>
+    <p>
+    Robotik cerrahi sistemleri doktorlara daha hassas operasyon yapma imkanı sağlar. Ameliyatlar daha güvenli hale gelirken iyileşme süresi kısalır. Ayrıca rehabilitasyon ve hasta bakımında kullanılan robotlar yaşam kalitesini artırır.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>🚀 Uzay ve Savunma</h3>
+    <p>
+    İnsanlar için tehlikeli olan bölgelerde robotlar görev alır. Uzay keşif araçları gezegenleri incelerken, savunma alanında bomba imha robotları insan hayatını korumaya yardımcı olur.
+    </p>
+  </div>
+
+</div>
+    <a href="index.html#kategoriler" class="btn">← Kategorilere Geri Dön</a>
+
+</section>
+
+</body>
+</html>

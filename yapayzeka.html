@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yapay Zeka | TechnoFuture</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#020712;
+    color:white;
+}
+
+.navbar{
+    height:75px;
+    padding:0 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#020712;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+}
+
+.ai-hero{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    padding:80px 6%;
+    background:
+    linear-gradient(90deg,#020712 0%,rgba(2,7,18,0.9) 45%,rgba(2,7,18,0.25) 100%);
+}
+
+.ai-hero-text{
+    max-width:600px;
+    z-index:2;
+}
+
+.ai-hero-text .ust{
+    color:#0ea5e9;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.ai-hero-text h1{
+    font-size:64px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.ai-hero-text h1 span{
+    color:#0b8cff;
+}
+
+.ai-hero-text p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:linear-gradient(135deg,#0ea5e9,#4f46e5);
+    padding:15px 28px;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.robot{
+    position:absolute;
+    right:5%;
+    bottom:0;
+    height:560px;
+    z-index:1;
+}
+
+.content{
+    padding:70px 8%;
+}
+
+.content h2{
+    color:#0ea5e9;
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.content p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:35px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin:30px 0;
+}
+
+.card{
+    background:#071122;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(14,165,233,0.25);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:white;
+}
+
+@media(max-width:900px){
+    .ai-hero{
+        text-align:center;
+    }
+
+    .robot{
+        opacity:0.25;
+        right:0;
+        height:520px;
+    }
+
+    .ai-hero-text h1{
+        font-size:42px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">◎ TECHNOFUTURE</a>
+
+    <div>
+               <a href="index.html">Anasayfa</a>
+
+        <a href="index.html#kategoriler">Kategoriler</a>
+    </div>
+</nav>
+
+<section class="ai-hero">
+
+    <div class="ai-hero-text">
+        <p class="ust">Geleceğin Teknolojileri</p>
+
+        <h1>Yapay Zeka<br><span>Dünyası</span></h1>
+
+        <p>
+            Yapay zeka; makinelerin öğrenmesini, analiz yapmasını ve karar vermesini
+            sağlayan geleceğin en önemli teknolojilerinden biridir.
+        </p>
+
+        <a href="#detay" class="btn">Detayları Gör →</a>
+    </div>
+
+    <img src="yapayzeka.png" class="robot" alt="Robot">
+</section>
+
+<section id="detay" class="content">
+
+    <h2>Yapay Zeka Nedir?</h2>
+    <p>
+        Yapay zeka (AI), bilgisayarların ve makinelerin insan zekâsına benzer şekilde öğrenme, düşünme, problem çözme ve karar verme yeteneklerini taklit edebilmesini sağlayan bir teknoloji alanıdır; bu sistemler büyük miktarda veriyi analiz ederek örüntüleri (pattern) keşfeder, deneyimlerden öğrenir ve zamanla kendini geliştirerek daha doğru sonuçlar üretir. İnsanlar nasıl geçmiş deneyimlerine bakarak yeni durumlara uyum sağlıyorsa, yapay zeka da makine öğrenmesi ve derin öğrenme gibi yöntemlerle eğitilerek benzer bir şekilde çalışır; örneğin bir görüntü tanıma sistemi binlerce fotoğraf üzerinden eğitildiğinde bir nesneyi ayırt edebilir ya da bir dil modeli insan dilini anlayıp anlamlı cevaplar üretebilir. Günümüzde yapay zeka; sağlık, eğitim, ulaşım, finans ve iletişim gibi birçok alanda aktif olarak kullanılmakta, hastalık teşhisinden otonom araçlara, kişisel öneri sistemlerinden sanal asistanlara kadar geniş bir yelpazede insan hayatını kolaylaştırmaktadır. Bununla birlikte yapay zeka, hızlı veri işleme, yüksek doğruluk ve otomasyon gibi önemli avantajlar sağlarken, yanlış veriyle eğitildiğinde hatalı sonuçlar üretme, etik sorunlar oluşturma ve bazı meslekleri dönüştürme gibi riskleri de beraberinde getirmektedir; bu nedenle yapay zeka teknolojilerinin geliştirilmesi kadar doğru ve sorumlu bir şekilde kullanılması da büyük önem taşımaktadır.
+    </p>
+
+    <h2>Kullanım Alanları</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Sağlık</h3>
+            <p>Yapay zeka sağlık alanında, hastalıkların erken teşhis edilmesi ve tedavi süreçlerinin iyileştirilmesinde önemli bir rol oynar. Özellikle röntgen, MR ve tomografi gibi tıbbi görüntüleri analiz ederek insan gözünün fark etmekte zorlanabileceği detayları tespit edebilir ve doktorlara daha hızlı ve doğru teşhis koyma konusunda destek sağlar. Bunun yanında hasta geçmiş verilerini inceleyerek kişiye özel tedavi planları oluşturulmasına yardımcı olur ve hastalık risklerini önceden tahmin edebilir. Bu sayede sağlık hizmetleri daha etkili, hızlı ve güvenilir hale gelir.</p>
+        </div>
+
+        <div class="card">
+            <h3>Eğitim</h3>
+            <p>Eğitim alanında yapay zeka, öğrencilerin bireysel öğrenme hızlarına ve ihtiyaçlarına göre özelleştirilmiş eğitim deneyimleri sunar. Akıllı eğitim sistemleri, öğrencinin hangi konularda eksik olduğunu analiz ederek ona uygun içerikler ve alıştırmalar önerir, böylece öğrenme süreci daha verimli hale gelir. Ayrıca öğretmenler için öğrencilerin gelişimini takip etmeyi kolaylaştırır ve ders planlarının daha etkili hazırlanmasına katkı sağlar. Yapay zeka destekli eğitim platformları sayesinde herkes kendi seviyesine uygun şekilde öğrenme fırsatı bulur.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ulaşım</h3>
+            <p>Yapay zeka ulaşım sektöründe, trafiğin daha düzenli ve güvenli hale gelmesini sağlayan önemli teknolojiler sunar. Otonom araçlar sayesinde sürücüsüz ulaşım mümkün hale gelirken, akıllı trafik sistemleri trafik yoğunluğunu analiz ederek ışık sürelerini optimize eder ve trafik akışını düzenler. Bu sistemler kazaları azaltmaya yardımcı olur, yakıt tüketimini düşürür ve ulaşım süresini kısaltır. Böylece şehir içi ulaşım daha hızlı, güvenli ve verimli bir hale gelir.</p>
+        </div>
+    </div>
+
+    <h2>Gelecekteki Önemi</h2>
+    <p>
+        Yapay zeka, gelecekte hem iş dünyasında hem de günlük yaşamda köklü değişimlere yol açacak en önemli teknolojilerden biri olarak görülmektedir. Birçok sektörde otomasyonun artmasıyla birlikte rutin işler makineler tarafından yapılırken, insanlar daha çok yaratıcılık ve strateji gerektiren alanlara yönelecektir. Yapay zeka, üretimden sağlığa, eğitimden ulaşıma kadar pek çok alanda süreçleri hızlandırarak verimliliği artırır, maliyetleri düşürür ve daha doğru kararlar alınmasını sağlar. Aynı zamanda akıllı asistanlar, otonom sistemler ve kişiselleştirilmiş hizmetler sayesinde insanların günlük yaşamını daha konforlu ve pratik hale getirir. Gelecekte yapay zekanın doğru ve etik bir şekilde kullanılması, teknolojinin insanlık yararına en üst düzeyde katkı sağlaması açısından büyük önem taşıyacaktır.
+<p></p>
+    <a href="index.html#kategoriler" class="btn">← Kategorilere Geri Dön</a>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biyoteknoloji | TechnoFuture</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial,sans-serif;background:#020712;color:white;}
+.navbar{height:75px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#020712;border-bottom:1px solid rgba(255,255,255,0.08);}
+.logo,.navbar a{color:white;text-decoration:none;font-weight:bold;}
+.logo{font-size:22px;}
+.navbar a{margin-left:25px;}
+.page-hero{min-height:620px;display:flex;align-items:center;padding:80px 6%;background:linear-gradient(90deg,#020712 0%,rgba(2,7,18,0.88) 45%,rgba(2,7,18,0.25) 100%),url("biyo.png");background-size:cover;background-position:center;}
+.hero-text{max-width:650px;}
+.ust{color:#0ea5e9;font-weight:bold;margin-bottom:20px;}
+.hero-text h1{font-size:64px;line-height:1.1;margin-bottom:25px;}
+.hero-text h1 span{color:#0b8cff;}
+.hero-text p{color:#cbd5e1;line-height:1.8;font-size:18px;margin-bottom:30px;}
+.btn{display:inline-block;background:linear-gradient(135deg,#0ea5e9,#4f46e5);padding:15px 28px;color:white;text-decoration:none;border-radius:10px;font-weight:bold;}
+.content{padding:70px 8%;}
+.content h2{color:#0ea5e9;font-size:32px;margin-bottom:15px;margin-top:35px;}
+.content p{color:#cbd5e1;line-height:1.8;font-size:17px;margin-bottom:30px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:30px 0;}
+.card{background:#071122;padding:25px;border-radius:15px;border:1px solid rgba(14,165,233,0.25);}
+.card h3{margin-bottom:10px;color:white;}
+@media(max-width:900px){.page-hero{text-align:center;}.hero-text h1{font-size:42px;}.cards{grid-template-columns:1fr;}}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">◎ TECHNOFUTURE</a>
+    <div>
+        <a href="index.html">Anasayfa</a>
+        <a href="index.html#kategoriler">Kategoriler</a>
+    </div>
+</nav>
+
+<section class="page-hero">
+    <div class="hero-text">
+        <p class="ust">Geleceğin Teknolojileri</p>
+        <h1>Biyo<br><span>Teknoloji</span></h1>
+        <p>
+            Biyoteknoloji, canlı organizmaları ve biyolojik sistemleri kullanarak
+            sağlık, tarım, çevre ve endüstri alanlarında yenilikçi çözümler geliştiren bir teknolojidir.
+        </p>
+        <a href="#detay" class="btn">Detayları Gör →</a>
+    </div>
+</section>
+
+<section id="detay" class="content">
+
+    <h2>Biyoteknoloji Nedir?</h2>
+    <p>
+        Biyoteknoloji, canlı hücreler, mikroorganizmalar, genler ve biyolojik süreçler
+        kullanılarak yeni ürünler ve yöntemler geliştirilmesini sağlayan bilimsel bir alandır.
+        Bu teknoloji sayesinde ilaç üretimi, genetik araştırmalar, tarımsal verimlilik,
+        hastalıkların teşhisi ve çevre dostu üretim yöntemleri geliştirilebilir.
+    </p>
+
+    <h2>Kullanım Alanları</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Sağlık</h3>
+            <p>
+                Aşı, ilaç, gen tedavisi ve hastalık teşhisi gibi alanlarda biyoteknoloji
+                önemli çözümler sunar.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Tarım</h3>
+            <p>
+                Daha dayanıklı bitkiler geliştirmek, verimi artırmak ve zararlılara karşı
+                daha etkili çözümler üretmek için kullanılabilir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Çevre</h3>
+            <p>
+                Atıkların temizlenmesi, biyoyakıt üretimi ve çevre dostu üretim süreçlerinde
+                biyoteknolojik yöntemler kullanılabilir.
+            </p>
+        </div>
+    </div>
+
+    <h2>Gelecekte Biyoteknoloji</h2>
+    <p>
+        Biyoteknoloji gelecekte hastalıkların daha erken teşhis edilmesi, kişiye özel tedavilerin
+        geliştirilmesi ve gıda üretiminin daha sürdürülebilir hale gelmesi açısından büyük önem
+        taşıyacaktır. Bu alanın gelişmesi, hem insan sağlığını hem de çevreyi olumlu yönde
+        etkileyebilir.
+    </p>
+
+    <a href="index.html#kategoriler" class="btn">← Kategorilere Geri Dön</a>
+
+</section>
+
+</body>
+</html>

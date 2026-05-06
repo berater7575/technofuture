@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uzay Teknolojileri | TechnoFuture</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#020712;
+    color:white;
+}
+
+.navbar{
+    height:75px;
+    padding:0 6%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#020712;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:22px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+}
+
+.page-hero{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+    padding:80px 6%;
+    background:
+    linear-gradient(90deg,#020712 0%,rgba(2,7,18,0.88) 45%,rgba(2,7,18,0.25) 100%),
+    url("uzay.png");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-text{
+    max-width:650px;
+}
+
+.ust{
+    color:#0ea5e9;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero-text h1{
+    font-size:64px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-text h1 span{
+    color:#0b8cff;
+}
+
+.hero-text p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(135deg,#0ea5e9,#4f46e5);
+    padding:15px 28px;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.content{
+    padding:70px 8%;
+}
+
+.content h2{
+    color:#0ea5e9;
+    font-size:32px;
+    margin-bottom:15px;
+    margin-top:35px;
+}
+
+.content p{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin:30px 0;
+}
+
+.card{
+    background:#071122;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(14,165,233,0.25);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:white;
+}
+
+@media(max-width:900px){
+    .page-hero{text-align:center;}
+    .hero-text h1{font-size:42px;}
+    .cards{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">◎ TECHNOFUTURE</a>
+    <div>
+        <a href="index.html">Anasayfa</a>
+        <a href="index.html#kategoriler">Kategoriler</a>
+    </div>
+</nav>
+
+<section class="page-hero">
+    <div class="hero-text">
+        <p class="ust">Geleceğin Teknolojileri</p>
+        <h1>Uzay <br><span>Teknolojileri</span></h1>
+        <p>
+            Uzay teknolojileri, insanlığın Dünya dışını keşfetmesini sağlayan
+            roketler, uydular, teleskoplar ve uzay araçlarından oluşur.
+        </p>
+        <a href="#detay" class="btn">Detayları Gör →</a>
+    </div>
+</section>
+
+<section id="detay" class="content">
+
+    <h2>Uzay Teknolojileri Nedir?</h2>
+    <p>
+        Uzay teknolojileri, Dünya atmosferinin ötesinde araştırma yapmak, haberleşme sağlamak, gözlem gerçekleştirmek ve bilimsel veriler toplamak amacıyla geliştirilen ileri düzey sistemlerin tümünü kapsar. Bu kapsamda kullanılan uydular, roketler, uzay sondaları ve teleskoplar, insanlığın evreni daha iyi anlamasına olanak tanıyan en önemli araçlar arasında yer alır. Özellikle son yıllarda gelişen teknoloji sayesinde uzay araştırmaları daha erişilebilir hale gelmiş, hem devlet kurumları hem de özel şirketler bu alana büyük yatırımlar yapmaya başlamıştır.
+
+Uzay teknolojileri, yalnızca bilimsel keşifler için değil, aynı zamanda günlük yaşamın birçok alanında da kritik bir rol üstlenmektedir. Örneğin, haberleşme uyduları sayesinde dünya genelinde kesintisiz iletişim sağlanmakta; internet, televizyon ve telefon hizmetleri geniş kitlelere ulaştırılmaktadır. Navigasyon sistemleri, özellikle GPS teknolojisi sayesinde ulaşım, lojistik ve bireysel seyahatlerde büyük kolaylık sağlamaktadır. Bunun yanı sıra meteoroloji uyduları, hava durumu tahminlerinin daha doğru yapılmasına yardımcı olurken; doğal afetlerin önceden tespit edilmesi ve gerekli önlemlerin alınmasında da önemli katkılar sunmaktadır.
+
+Uzay teknolojilerinin bir diğer önemli katkısı ise savunma ve güvenlik alanında ortaya çıkmaktadır. Gelişmiş gözlem uyduları sayesinde ülkeler, sınır güvenliğini sağlamak, stratejik bölgeleri izlemek ve olası tehditleri erken aşamada tespit etmek için uzaydan elde edilen verilerden faydalanmaktadır. Aynı zamanda bu teknolojiler, çevre kirliliğinin izlenmesi, iklim değişikliğiyle mücadele ve doğal kaynakların yönetimi gibi küresel sorunların çözümünde de etkin bir şekilde kullanılmaktadır.
+
+Gelecekte uzay teknolojilerinin çok daha ileri seviyelere ulaşması beklenmektedir. Mars ve Ay gibi gök cisimlerine yapılması planlanan insanlı görevler, uzay turizminin gelişmesi ve derin uzay araştırmalarının hız kazanması, bu alanın potansiyelini gözler önüne sermektedir. Yapay zeka ve robotik sistemlerin uzay görevlerinde daha fazla yer almasıyla birlikte, hem maliyetlerin düşmesi hem de daha karmaşık görevlerin başarıyla gerçekleştirilmesi mümkün hale gelecektir.
+
+Sonuç olarak, uzay teknolojileri yalnızca bilim dünyası için değil, tüm insanlık için büyük bir öneme sahiptir. Hem evrenin sırlarını keşfetmemize yardımcı olmakta hem de günlük yaşamımızı kolaylaştıran sayısız uygulamaya zemin hazırlamaktadır. Bu nedenle, uzay teknolojilerine yapılan yatırımlar ve araştırmalar, geleceğin şekillenmesinde belirleyici bir rol oynamaya devam edecektir.
+
+    </p>
+
+    <h2>Kullanım Alanları</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Haberleşme</h3>
+            <p>
+                Uydular sayesinde televizyon yayınları, internet bağlantıları, telefon iletişimi ve küresel haberleşme sistemleri çok daha geniş alanlara ulaşabilir; böylece dünyanın en uzak bölgelerinde bile insanlar kesintisiz iletişim kurabilir, bilgiye hızlı bir şekilde erişebilir ve küresel ölçekte veri alışverişi gerçekleştirebilir. Özellikle haberleşme uyduları, denizler, dağlık bölgeler ve altyapının yetersiz olduğu alanlarda bile bağlantı sağlayarak modern yaşamın vazgeçilmez bir parçası haline gelmiştir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Navigasyon</h3>
+            <p>
+               GPS ve benzeri konum belirleme sistemleri uzay teknolojileri sayesinde çalışır ve bu sistemler sayesinde kullanıcılar dünya üzerindeki konumlarını metreler hatta santimetreler seviyesinde hassasiyetle belirleyebilir. Ulaşım, haritacılık ve lojistik alanlarında büyük kolaylık sağlayan bu teknolojiler, araç navigasyonundan hava ve deniz taşımacılığına kadar birçok sektörde güvenliği artırır, zaman tasarrufu sağlar ve operasyonel verimliliği önemli ölçüde yükseltir.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bilimsel Araştırma</h3>
+            <p>
+                Uzay teleskopları ve keşif araçları, gezegenleri, yıldızları ve galaksileri detaylı bir şekilde inceleyerek evren hakkında yeni ve derinlemesine bilgiler elde edilmesini sağlar; bu sayede astronomlar evrenin oluşumu, kara delikler, karanlık madde ve diğer kozmik olaylar hakkında daha kapsamlı veriler toplayabilir. Ayrıca bu araştırmalar, yalnızca uzayı anlamakla kalmayıp, Dünya’nın kökeni, iklim değişiklikleri ve yaşamın oluşumu gibi konulara da ışık tutarak bilimsel gelişime büyük katkı sağlar.
+            </p>
+        </div>
+    </div>
+
+    <h2>Gelecekte Uzay Teknolojileri</h2>
+    <p>
+    
+
+Gelecekte uzay teknolojilerinin daha da gelişmesiyle birlikte Ay ve Mars görevleri, uzay madenciliği, yeniden kullanılabilir roket sistemleri ve uzayda yaşam alanları kurma gibi konular çok daha büyük bir önem kazanacaktır. Özellikle Ay ve Mars’a yapılması planlanan insanlı görevler, yalnızca keşif amaçlı değil, aynı zamanda bu gök cisimlerinde kalıcı üsler kurma hedefini de beraberinde getirmektedir. Bu durum, insanlığın farklı gezegenlerde yaşamı sürdürebilme potansiyelini ortaya çıkararak uzay araştırmalarında yeni bir dönemin başlangıcını simgelemektedir.
+
+Bunun yanı sıra uzay madenciliği, asteroitler ve diğer gök cisimlerinde bulunan değerli madenlerin çıkarılmasını mümkün kılarak hem ekonomik hem de teknolojik açıdan büyük fırsatlar sunabilir. Yeniden kullanılabilir roket teknolojileri sayesinde uzaya erişim maliyetlerinin önemli ölçüde düşmesi beklenirken, bu durum daha fazla ülkenin ve özel şirketin uzay çalışmalarına katılımını kolaylaştıracaktır. Ayrıca, uzayda kurulması planlanan yaşam alanları ve uzay istasyonları, uzun süreli görevler için gerekli olan yaşam destek sistemlerinin geliştirilmesini sağlayacak ve insanın uzayda kalıcı olarak yaşayabilmesinin önünü açacaktır.
+
+Tüm bu gelişmeler, insanlığın yalnızca Dünya ile sınırlı kalmamasını sağlayabilir ve evrenin derinliklerine doğru daha kapsamlı keşiflerin yapılmasına imkan tanıyabilir. Aynı zamanda bu süreç, bilim, teknoloji ve mühendislik alanlarında büyük ilerlemelere yol açarak yeni nesil teknolojilerin ortaya çıkmasına katkı sağlayacaktır. Uzay teknolojilerindeki bu hızlı ilerleme, gelecekte insanlığın yaşam biçimini kökten değiştirebilecek potansiyele sahip olup, hem bilimsel hem de ekonomik açıdan yeni bir çağın kapılarını aralayabilir.
+
+    </p>
+
+    <a href="index.html#kategoriler" class="btn">← Kategorilere Geri Dön</a>
+
+</section>
+
+</body>
+</html>
